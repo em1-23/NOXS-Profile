@@ -20,7 +20,7 @@ function Contact(){
                     For More Attention Follow Me In This Socials <br />
                     <section className="Social">
                         <h4 className="CyberBank">My Social</h4>
-                        <ul style={{display:"flex",listStyle:"none",gap:"5px",padding:"3px 5px",justifyContent:"space-between",border:"1px solid #7700ff",borderRadius:".3rem"}}>
+                        <ul style={{display:"flex",listStyle:"none",gap:"5px",padding:"3px 5px",justifyContent:"space-between",flexWrap:"wrap",border:"1px solid #7700ff",borderRadius:".3rem"}}>
                             <li><a href="https://www.instagram.com/eplat.form/">INSTAGRAM</a></li>
                             <li><a href="mailto:melngar650@gmail.com">GMAIL</a></li>
                             <li><a href="https://www.linkedin.com/in/mahmoudahmedelngar01027680112">LINKED IN</a></li>
