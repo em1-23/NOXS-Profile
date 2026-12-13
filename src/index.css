@@ -36,6 +36,7 @@ a{
 }
 .Header{
     display: flex;
+    box-sizing: border-box;
     padding: 1px 20px;
     align-items: center;
     position: fixed;
@@ -341,6 +342,13 @@ ul.header li:hover{
     }
 }
 @media (max-width:678px){
+    .SkillBars{
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .SkillBARR{
+        width: 100%;
+    }
     h1.logo{
         font-size: calc(var(--Font-size)*1.1);
     }
