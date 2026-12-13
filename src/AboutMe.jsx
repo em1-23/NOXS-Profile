@@ -15,7 +15,6 @@ function About(){
                     <br /><br />
                     And I'm Ready To Use Every Atom In My Miend To Be Useful On Your Project <br />
                 </p>
-                <img src="" />
             </section>
         </div>
     );
